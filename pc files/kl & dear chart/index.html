@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>KL & Dear Lottery Result</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>KL & DEAR RESULTS</h2>
+
+<div class="buttons">
+  <button onclick="setType('kerala')">Kerala</button>
+  <button onclick="setType('dear')">Dear</button>
+</div>
+
+<input type="date" id="datePicker" onchange="loadData()">
+
+<div id="result"></div>
+
+<h3>Charts</h3>
+<canvas id="chart"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

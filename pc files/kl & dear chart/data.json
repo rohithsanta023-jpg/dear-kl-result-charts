@@ -1,0 +1,23 @@
+[
+  {
+    "date": "2026-04-23",
+    "kerala": {
+      "result": "127849",
+      "image": "images/kerala.jpg"
+    },
+    "dear": {
+      "1pm": {
+        "result": "64843",
+        "image": "images/dear1.jpg"
+      },
+      "6pm": {
+        "result": "66321",
+        "image": "images/dear6.jpg"
+      },
+      "8pm": {
+        "result": "44927",
+        "image": "images/dear8.jpg"
+      }
+    }
+  }
+]
